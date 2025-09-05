@@ -1,9 +1,9 @@
-grid.png: bingo.py tasks.txt
+grid.pdf: bingo.py tasks.txt
 	uv run bingo.py \
 		--title "Бинго в ЮВА" \
 		--subtitle "Отмечайте выполненные клетки" \
 		--instructions "Цель: заполнить ряд, колонку или диагональ" \
-		--output grid.png \
+		--output grid.pdf \
 		< tasks.txt
 
 .PHONY: clean
