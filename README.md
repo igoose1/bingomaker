@@ -4,6 +4,9 @@ For running, it's recommended to use
 [uv](https://docs.astral.sh/uv/getting-started/installation/), an extremely
 fast Python package and project manager.
 
+This work is marked CC0 1.0.
+
+
 ## Usage
 
 ```

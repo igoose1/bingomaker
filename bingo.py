@@ -5,6 +5,8 @@
 #     "matplotlib",
 # ]
 # ///
+# This work is marked CC0 1.0.
+
 
 import sys
 from pathlib import Path
